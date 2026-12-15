@@ -1,0 +1,49 @@
+---
+import Legal from '../../layouts/Legal.astro';
+import { href } from '../../i18n';
+import { site } from '../../site.config';
+const mail = `mailto:${site.contactEmail}`;
+---
+
+<Legal lang="es" path="privacy" title="Política de privacidad" description="Cómo BlockyRaven y el juego Clawpon tratan tus datos.">
+  <p>Esta política cubre el juego <strong>Clawpon</strong> (paquete de Android <code>{site.clawponPackage}</code>) y este sitio web. Los dos son de BlockyRaven, un estudio independiente de una sola persona. Si algo no queda claro, escríbenos a <a href={mail}>{site.contactEmail}</a>.</p>
+
+  <div class="callout">
+    <p><strong>En resumen:</strong> Clawpon no tiene cuentas, ni anuncios, ni compras con dinero real. Tu progreso se guarda solo en tu teléfono. No recopilamos, vendemos ni compartimos tus datos personales.</p>
+  </div>
+
+  <h2>Qué guarda Clawpon</h2>
+  <p>Clawpon guarda tu progreso (monedas, fichas, premios, álbum, ajustes e idioma) en un archivo dentro de tu dispositivo. Ese archivo nunca sale de tu teléfono y nosotros no podemos verlo. Si desinstalas el juego o borras su almacenamiento, se elimina.</p>
+
+  <h2>Qué no hace Clawpon</h2>
+  <ul>
+    <li>No pide tu nombre, correo, teléfono, ubicación, contactos, fotos ni ningún otro dato personal.</li>
+    <li>No muestra anuncios ni incluye SDK de publicidad o seguimiento.</li>
+    <li>No vende nada con dinero real. Las monedas y los premios solo existen dentro del juego.</li>
+    <li>No tiene chat, funciones sociales ni sistema de cuentas.</li>
+  </ul>
+
+  <h2>El motor del juego</h2>
+  <p>Clawpon está hecho con el motor Unity. Unity puede recibir información técnica limitada que no te identifica (como el modelo del dispositivo, el sistema operativo y datos de rendimiento) para mejorar el motor. Esto se rige por la <a href="https://unity.com/legal/privacy-policy">Política de privacidad de Unity</a>.</p>
+
+  <h2>Google Play</h2>
+  <p>Google gestiona las descargas, instalaciones, actualizaciones e informes de errores a través de Google Play, según la <a href="https://policies.google.com/privacy?hl=es">Política de privacidad de Google</a>. Google puede mostrarnos estadísticas anónimas de errores y uso en la Play Console; nunca te identifican.</p>
+
+  <h2>Este sitio web</h2>
+  <p>Este sitio no usa cookies, analíticas ni formularios. Está alojado en GitHub Pages, que puede registrar tu dirección IP por seguridad, como explica la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">Declaración de privacidad de GitHub</a>. Los enlaces a itch.io y Google Play llevan a sitios con sus propias políticas.</p>
+
+  <h2>Cuando nos escribes</h2>
+  <p>Si nos escribes, usamos tu correo y tu mensaje solo para responderte. Los guardamos mientras la conversación lo necesite y los borramos antes si nos lo pides.</p>
+
+  <h2>Niños y niñas</h2>
+  <p>Clawpon está pensado para jugadores de todas las edades. Como el juego no recopila datos personales, tampoco recopila datos de menores.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Puedes preguntarnos en cualquier momento qué datos tenemos sobre ti (normalmente ninguno, o solo tus correos) y pedirnos que los borremos. Mira <a href={href('es', 'delete-data')}>Borrar mis datos</a>.</p>
+
+  <h2>Cambios</h2>
+  <p>Si algún día Clawpon empieza a recopilar datos, por ejemplo al agregar funciones en línea, anuncios o compras, actualizaremos esta página antes de publicar esa versión y cambiaremos la fecha de arriba.</p>
+
+  <h2>Contacto</h2>
+  <p>BlockyRaven — <a href={mail}>{site.contactEmail}</a></p>
+</Legal>

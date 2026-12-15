@@ -1,0 +1,37 @@
+---
+import Legal from '../layouts/Legal.astro';
+import { site } from '../site.config';
+const mail = `mailto:${site.contactEmail}`;
+---
+
+<Legal lang="en" path="terms" title="Terms of Service" description="The rules for playing Clawpon and using BlockyRaven's website.">
+  <p>These terms apply to the game <strong>Clawpon</strong> and to this website, both made by BlockyRaven. By installing or playing Clawpon you agree to them. If you don’t agree, please uninstall the game.</p>
+
+  <h2>Playing Clawpon</h2>
+  <p>We give you a personal, non-exclusive, non-transferable licence to install Clawpon from Google Play and play it on your own devices for non-commercial purposes.</p>
+  <p>Please don’t copy, resell, decompile or modify the game, extract its art, models, music or sounds, or use cheats or tools that alter how it works.</p>
+
+  <h2>Coins, tickets and prizes</h2>
+  <p>Coins, tickets, prizes and other items in Clawpon are part of the game. They have no real-world value, can’t be exchanged for money, and can’t be transferred to another player or device. Because your progress is saved only on your phone, uninstalling the game or clearing its data deletes it, and we can’t recover it.</p>
+
+  <h2>Game changes</h2>
+  <p>We may update Clawpon to fix problems, balance the game or add content, and items or features may change as a result. We will try to keep your saved progress working across updates.</p>
+
+  <h2>Our work</h2>
+  <p>Clawpon, the BlockyRaven name and raven logo, and the art, models, music and text on this site belong to BlockyRaven or are used under licence. Third-party assets are credited inside the game.</p>
+
+  <h2>Assets sold on itch.io</h2>
+  <p>Models and packs we sell on <a href={site.itchProfile}>itch.io</a> come with their own licence, included in each download. Those licences, together with itch.io’s terms, govern how you can use them.</p>
+
+  <h2>No warranty</h2>
+  <p>Clawpon is provided free and “as is”. We work hard to make it fun and stable, but we can’t promise it will always run without errors or on every device.</p>
+
+  <h2>Limitation of liability</h2>
+  <p>To the extent the law allows, BlockyRaven is not liable for indirect or incidental damage, or for loss of game progress, arising from using the game. Nothing in these terms limits rights you have as a consumer under the law of your country.</p>
+
+  <h2>Changes to these terms</h2>
+  <p>We may update these terms when the game changes. The date at the top shows the latest version; continuing to play after an update means you accept it.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about these terms: <a href={mail}>{site.contactEmail}</a></p>
+</Legal>

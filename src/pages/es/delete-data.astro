@@ -1,0 +1,25 @@
+---
+import Legal from '../../layouts/Legal.astro';
+import { site } from '../../site.config';
+const mail = `mailto:${site.contactEmail}?subject=Borrar%20datos%20de%20Clawpon`;
+---
+
+<Legal lang="es" path="delete-data" title="Borrar mis datos" description="Cómo borrar tu progreso de Clawpon y cualquier dato que BlockyRaven tenga sobre ti.">
+  <p>Clawpon no tiene cuentas y guarda tu progreso solo en tu dispositivo, así que el control es tuyo. Así puedes borrarlo todo.</p>
+
+  <h2>Borrar tu progreso dentro del juego</h2>
+  <ol>
+    <li>Abre Clawpon y toca <strong>Opciones</strong>.</li>
+    <li>Toca <strong>Borrar el progreso</strong> y confirma dos veces.</li>
+  </ol>
+  <p>Se borran tus premios, monedas, fichas, estrellas y cosméticos, y el juego empieza de cero. No se puede deshacer.</p>
+
+  <h2>Borrar todo de tu teléfono</h2>
+  <p>Al desinstalar Clawpon se borran todos sus datos. Si quieres conservar el juego pero limpiar sus datos, ve a <strong>Ajustes → Aplicaciones → Clawpon → Almacenamiento → Borrar almacenamiento</strong> (los nombres cambian un poco según el teléfono).</p>
+
+  <h2>Borrar los datos que tenemos nosotros</h2>
+  <p>Los únicos datos personales que podemos tener son los correos que nos enviaste. Para que los borremos, escribe a <a href={mail}>{site.contactEmail}</a> desde la misma dirección con el asunto “Borrar datos de Clawpon”. Los eliminamos en un plazo de 30 días y te lo confirmamos por correo.</p>
+
+  <h2>Datos que tiene Google</h2>
+  <p>Tus instalaciones y reseñas de Google Play las gestiona Google. Puedes revisarlas o borrarlas desde tu <a href="https://myaccount.google.com/data-and-privacy?hl=es">Cuenta de Google</a>.</p>
+</Legal>

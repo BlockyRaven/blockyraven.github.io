@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 8 732 800" role="img" aria-hidden="true">
+<g id="mascota" stroke-width="2.6" stroke-linejoin="round">
+<g id="cola">
+<path stroke-width="2.6" id="cola-plumas" fill="#fef8f3" stroke="#1e1e1e" d="M90.25 664L206.5 586.15L262 600L324.75 677.75L253.85 736.65L202.5 734.15L144.3 765.1L141.9 674Z"/>
+<path stroke-width="2.6" id="cola-pluma-clara" fill="#fef8f3" stroke="#1e1e1e" d="M44.1 758.4L141.9 674L206 632.5L198.35 675.9L211.75 675L144.3 765.1Z"/>
+<path fill="none" stroke="#2d2b2d" stroke-width="2.4" stroke-linecap="butt" d="M205.72 634.08L198.63 674.32M199.95 675.79L210.15 675.11"/>
+<path stroke-width="2.6" id="cola-pluma-media" fill="#fef8f3" stroke="#1e1e1e" d="M206 632.5L221.35 665.6L211.75 675L198.35 675.9Z"/>
+</g>
+<g id="cuerpo">
+<path stroke-width="2.6" id="cuerpo-torso" fill="#fef8f3" stroke="#1e1e1e" d="M305.5 248.35L340 200L560 200L677.55 252.1L603.85 267.65L614.15 303.35L628.1 343.35L700 380L690 480L612 590L594.65 650.35L571.25 660.25L532 666L484.4 664.15L411 664.1L375 663L300 560L230 420L240 330L291.15 302.85Z"/>
+<path stroke-width="2.6" id="cuerpo-pliegue" fill="#fef8f3" stroke="#1e1e1e" d="M604.4 588.1L612.25 567.25L599.75 617.5L573.5 628.5L561.75 621.75L585.75 612Z"/>
+<path stroke-width="2.6" id="cuerpo-pecho-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M434.25 303.25L447.5 352.25L462 400L427 397.75Z"/>
+<path fill="none" stroke="#262425" stroke-width="2.4" stroke-linecap="butt" d="M434.67 304.79L447.08 350.71M447.96 353.78L461.54 398.47"/>
+<path stroke-width="2.6" id="cuerpo-pecho" fill="#fef8f3" stroke="#1e1e1e" d="M434.25 303.25L467.5 299.5L479.5 336.5L500 400L462 400L447.5 352.25Z"/>
+</g>
+<g id="pata-izquierda">
+<path stroke-width="2.6" id="pata-izquierda-muslo-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M345 598.75L398.75 628.25L373.75 626.6L361.4 699L339 684.15Z"/>
+<path fill="none" stroke="#1e1e1e" stroke-width="2.4" stroke-linecap="butt" d="M373.48 628.18L361.67 697.42M360.07 698.12L340.33 685.03"/>
+<path stroke-width="2.6" id="pata-izquierda-muslo" fill="#fef8f3" stroke="#1e1e1e" d="M373.75 626.6L426.65 627L411 664.1L397.4 699L361.4 699Z"/>
+<path fill="none" stroke="#2c2a2d" stroke-width="2.4" stroke-linecap="butt" d="M395.8 699L363 699"/>
+<path stroke-width="2.6" id="pata-izquierda-tobillo-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M339 684.15L361.4 699L355 736.35L329 734.75Z"/>
+<path fill="none" stroke="#363332" stroke-width="2.4" stroke-linecap="butt" d="M361.13 700.58L355.27 734.77M342.88 735.6L330.6 734.85"/>
+<path stroke-width="2.6" id="pata-izquierda-tobillo" fill="#fef8f3" stroke="#1e1e1e" d="M361.4 699L397.4 699L388 736.85L355 736.35Z"/>
+<path stroke-width="2.6" id="pata-izquierda-dedo-trasero-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M320.75 734.5L344.5 735.25L355.3 781.6L305 781.75Z"/>
+<path fill="none" stroke="#3d3836" stroke-width="2.4" stroke-linecap="butt" d="M338.09 735.05L342.9 735.2M337.1 781.65L327.1 781.68M305.51 780.23L320.09 736.47"/>
+<path stroke-width="2.6" id="pata-izquierda-dedo-trasero-fondo" fill="#fef8f3" stroke="#1e1e1e" d="M327 760.4L338.7 781.55L325.5 781.65Z"/>
+<path stroke-width="2.6" id="pata-izquierda-dedo-trasero" fill="#fef8f3" stroke="#1e1e1e" d="M288.9 734.9L320 734.75L305 781.75L271.6 782.15L286.4 740.1Z"/>
+<path stroke-width="2.6" id="pata-izquierda-dedo-delantero-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M374.4 736.9L396.75 734.75L412 781.75L386.5 779Z"/>
+<path fill="none" stroke="#3a3635" stroke-width="2.4" stroke-linecap="butt" d="M398.32 739.57L411.51 780.23M375.51 740.77L374.84 738.44M386.06 777.46L376.4 743.84"/>
+<path stroke-width="2.6" id="pata-izquierda-dedo-delantero" fill="#fef8f3" stroke="#1e1e1e" d="M385.15 734.1L426.65 733.25L432.5 736.9L450.15 782.15L412 781.75L396.75 738.4Z"/>
+<path stroke-width="2.6" id="pata-izquierda-dedo-medio" fill="#fef8f3" stroke="#1e1e1e" d="M336.5 734.65L372.75 734.75L376.5 742.15L391.4 794.75L350.15 794.65L346 786L338.5 743.5Z"/>
+</g>
+<g id="pata-derecha">
+<path stroke-width="2.6" id="pata-derecha-muslo-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M484.4 664.15L531.9 625.1L526.6 698.5L498 701.25Z"/>
+<path fill="none" stroke="#1f1f1e" stroke-width="2.4" stroke-linecap="butt" d="M530.63 642.71L526.72 696.9M525.01 698.65L499.59 701.1"/>
+<path stroke-width="2.6" id="pata-derecha-muslo" fill="#fef8f3" stroke="#1e1e1e" d="M539.35 627L576.4 627.4L571.25 660.25L562.75 698.75L526.6 698.5L532 641.2Z"/>
+<path fill="none" stroke="#2f2d2f" stroke-width="2.4" stroke-linecap="butt" d="M561.15 698.74L528.2 698.51"/>
+<path stroke-width="2.6" id="pata-derecha-tobillo-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M498 701.25L526.6 698.5L536.4 735.25L507.5 737.5Z"/>
+<path fill="none" stroke="#423d3b" stroke-width="2.4" stroke-linecap="butt" d="M527.01 700.05L535.99 733.7"/>
+<path stroke-width="2.6" id="pata-derecha-tobillo" fill="#fef8f3" stroke="#1e1e1e" d="M526.6 698.5L562.75 698.75L571.75 738.15L536.4 735.25Z"/>
+<path stroke-width="2.6" id="pata-derecha-dedo-medio-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M578.75 731.25L610 734.5L630.4 782.15L605.5 779Z"/>
+<path fill="none" stroke="#2b2929" stroke-width="2.4" stroke-linecap="butt" d="M580.34 731.42L607.9 734.28M611.02 736.88L629.77 780.68"/>
+<path stroke-width="2.6" id="pata-derecha-dedo-medio" fill="#fef8f3" stroke="#1e1e1e" d="M542 732.15L585 730.65L607.4 782L568.35 781.5L548.75 734.6Z"/>
+<path fill="none" stroke="#685e5b" stroke-width="2.4" stroke-linecap="butt" d="M571.02 731.14L583.4 730.71M567.73 780.02L549.37 736.08"/>
+<path stroke-width="2.6" id="pata-derecha-dedo-trasero" fill="#fef8f3" stroke="#1e1e1e" d="M481.6 735.4L548.75 734.6L568.35 781.5L472.9 775L478.75 738.75Z"/>
+<path stroke-width="2.6" id="pata-derecha-dedo-delantero" fill="#fef8f3" stroke="#1e1e1e" d="M569.4 730.65L631.9 730L644.95 734.55L647.5 739.15L666.5 781.5L630.4 782.15L609.35 735.85Z"/>
+</g>
+<g id="cubo">
+<path stroke-width="2.6" id="cubo-izquierda" fill="#b17520" stroke="#1e1e1e" d="M398.25 364.5L505.75 408.15L505.75 529L400 481.4Z"/>
+<path fill="none" stroke="#b17520" stroke-width="2.4" stroke-linecap="butt" d="M399.73 365.1L504.27 407.55M505.75 409.75L505.75 527.4"/>
+<path stroke-width="2.6" id="cubo-derecha" fill="#c88826" stroke="#1e1e1e" d="M505.75 408.15L613 365.35L613.4 481.65L505.75 529Z"/>
+<path fill="none" stroke="#c88826" stroke-width="2.4" stroke-linecap="butt" d="M507.24 407.56L611.51 365.94"/>
+<path stroke-width="2.6" id="cubo-arriba" fill="#edaf4b" stroke="#1e1e1e" d="M398.25 364.5L519.7 326.15L613 365.35L505.75 408.15Z"/>
+</g>
+<g id="ala-izquierda">
+<path stroke-width="2.6" id="ala-izquierda-hombro-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M288.2 360.5L343.4 341.4L328.5 381.85Z"/>
+<path fill="none" stroke="#282628" stroke-width="2.4" stroke-linecap="butt" d="M289.71 359.98L341.89 341.92M327.09 381.1L292.17 362.61"/>
+<path stroke-width="2.6" id="ala-izquierda-hombro" fill="#fef8f3" stroke="#1e1e1e" d="M214 329.25L291.15 302.85L325.75 291.4L355.4 302.6L343.4 341.4L288.2 360.5L217.65 332.25Z"/>
+<path fill="none" stroke="#333033" stroke-width="2.4" stroke-linecap="butt" d="M286.71 359.91L219.14 332.84"/>
+<path stroke-width="2.6" id="ala-izquierda-plumas-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M253.65 522.65L307 570.9L345 598.75L340.4 685.9L324.75 677.75L290.4 653.9L245.1 619.85L248.75 574.15Z"/>
+<path fill="none" stroke="#282729" stroke-width="2.4" stroke-linecap="butt" d="M254.84 523.72L305.81 569.83M308.29 571.85L343.71 597.8M245.23 618.26L248.62 575.74M248.9 572.56L253.5 524.24"/>
+<path stroke-width="2.6" id="ala-izquierda-plumas" fill="#fef8f3" stroke="#1e1e1e" d="M178.9 510.65L248.75 574.15L245.1 619.85L206.5 586.15L171.6 549.85Z"/>
+<path fill="none" stroke="#2f2d30" stroke-width="2.4" stroke-linecap="butt" d="M180.08 511.73L247.57 573.07"/>
+<path stroke-width="2.6" id="ala-izquierda-plumas-claras" fill="#fef8f3" stroke="#1e1e1e" d="M203.25 429.6L297 497.5L342.4 526L400.25 559L400.25 628.25L345 598.75L307 570.9L253.65 522.65L248.75 574.15L178.9 510.65Z"/>
+<path fill="none" stroke="#625956" stroke-width="2.4" stroke-linecap="butt" d="M204.55 430.54L295.7 496.56M298.36 498.35L341.04 525.15M343.79 526.79L398.86 558.21M179.36 509.12L202.79 431.13"/>
+<path stroke-width="2.6" id="ala-izquierda-brazo" fill="#fef8f3" stroke="#1e1e1e" d="M214 329.25L217.65 332.25L327.15 403.4L436.4 465.25L435.6 576L400.25 559L342.4 526L297 497.5L203.25 429.6L178.9 510.65L137.85 467L174.25 395.65Z"/>
+<path fill="none" stroke="#343134" stroke-width="2.4" stroke-linecap="butt" d="M218.99 333.12L325.81 402.53M328.54 404.19L435.01 464.46M436.39 466.85L435.61 574.4"/>
+<path stroke-width="2.6" id="ala-izquierda-canto" fill="#fef8f3" stroke="#1e1e1e" d="M217.65 332.25L291.4 360.65L377.9 406.5L461.85 452.85L436.4 465.25L327.15 403.4Z"/>
+<path fill="none" stroke="#484446" stroke-width="2.4" stroke-linecap="butt" d="M460.41 453.55L437.84 464.55"/>
+<path stroke-width="2.6" id="ala-izquierda-punta" fill="#fef8f3" stroke="#1e1e1e" d="M436.4 465.25L461.85 452.85L461.65 562.65L435.6 576Z"/>
+</g>
+<g id="ala-derecha">
+<path stroke-width="2.6" id="ala-derecha-hombro" fill="#fef8f3" stroke="#1e1e1e" d="M614.15 303.35L664.65 303.25L712.6 366.35L682.25 371.5L628.1 343.35Z"/>
+<path fill="none" stroke="#312f32" stroke-width="2.4" stroke-linecap="butt" d="M711.02 366.62L683.83 371.23"/>
+<path stroke-width="2.6" id="ala-derecha-plumas-sombra" fill="#fef8f3" stroke="#1e1e1e" d="M600 618.5L649.5 586.9L631.5 672.25L595.6 698.15L594.65 650.35Z"/>
+<path fill="none" stroke="#1e1e1e" stroke-width="2.4" stroke-linecap="butt" d="M601.35 617.64L648.15 587.76M649.17 588.47L631.83 670.68"/>
+<path stroke-width="2.6" id="ala-derecha-plumas" fill="#fef8f3" stroke="#1e1e1e" d="M714.5 523.5L694 602.75L687.75 625.25L658 650.75L631.5 672.25L649.5 586.9Z"/>
+<path fill="none" stroke="#29282a" stroke-width="2.4" stroke-linecap="butt" d="M714.1 525.05L694.4 601.2M650.65 585.78L713.35 524.62"/>
+<path stroke-width="2.6" id="ala-derecha-plumas-claras" fill="#fef8f3" stroke="#1e1e1e" d="M756.5 431.6L738.25 562L694 602.75L714.5 523.5L649.5 586.9L600 618.5L611.35 547.4L654.5 516L703.55 478.35Z"/>
+<path fill="none" stroke="#6b615e" stroke-width="2.4" stroke-linecap="butt" d="M612.64 546.46L653.21 516.94M655.77 515.03L702.28 479.32M704.75 477.29L755.3 432.66"/>
+<path stroke-width="2.6" id="ala-derecha-brazo" fill="#fef8f3" stroke="#1e1e1e" d="M712.6 366.35L756.5 431.6L703.55 478.35L654.5 516L611.35 547.4L575.25 574.75L551.35 563.85L551.4 454.85L577.6 464.4L645.25 420.15Z"/>
+<path fill="none" stroke="#343134" stroke-width="2.4" stroke-linecap="butt" d="M552.9 455.4L576.1 463.85M578.94 463.52L643.91 421.03M646.5 419.15L711.35 367.35"/>
+<path stroke-width="2.6" id="ala-derecha-canto" fill="#fef8f3" stroke="#1e1e1e" d="M682.25 371.5L712.6 366.35L645.25 420.15L577.6 464.4L551.4 454.85Z"/>
+</g>
+<g id="cabeza">
+<path stroke-width="2.6" id="cabeza-lado" fill="#fef8f3" stroke="#1e1e1e" d="M255.5 81.5L339 97L384 268.5L304.35 252L256.6 269.15L270.4 197.85L237 211.5L220.75 163.75L262.65 133.5Z"/>
+<path fill="none" stroke="#29282a" stroke-width="2.4" stroke-linecap="butt" d="M257.07 81.79L337.43 96.71M339.41 98.55L383.59 266.95"/>
+<path stroke-width="2.6" id="cabeza-cara" fill="#fef8f3" stroke="#1e1e1e" d="M378.1 119.5L588 36.9L620.4 130.4L600 200L455.1 241.4L421 253.5Z"/>
+<path fill="none" stroke="#292729" stroke-width="2.4" stroke-linecap="butt" d="M379.59 118.91L586.51 37.49M453.59 241.94L422.51 252.96M420.51 251.98L378.59 121.02"/>
+<path stroke-width="2.6" id="cabeza-arriba" fill="#fef8f3" stroke="#1e1e1e" d="M255.5 81.5L463.5 19.5L588 36.9L378.1 119.5L421 253.5L455.1 241.4L484.3 295.65L398 316.6L339 97Z"/>
+</g>
+<g id="ojos">
+<path stroke-width="2.6" id="ojos-izquierdo" fill="#fef8f3" stroke="#1e1e1e" d="M424.75 145L458 132.75L469.75 168.75L436.75 181.25Z"/>
+<path stroke-width="2.6" id="ojos-derecho" fill="#fef8f3" stroke="#1e1e1e" d="M541.3 99.8L573 87L587.3 126L553.8 137.5Z"/>
+</g>
+<g id="pico">
+<path stroke-width="2.6" id="pico-lado" fill="#fef8f3" stroke="#1e1e1e" d="M501.1 147.75L693.7 203.15L750.75 266.15L677.55 252.1L455.1 241.4Z"/>
+<path fill="none" stroke="#47423f" stroke-width="2.4" stroke-linecap="butt" d="M502.64 148.19L692.16 202.71M694.77 204.34L749.68 264.96"/>
+<path stroke-width="2.6" id="pico-arriba" fill="#fef8f3" stroke="#1e1e1e" d="M501.1 147.75L589.75 120.25L707 162.5L729.65 209.65L750.75 266.15L693.7 203.15Z"/>
+</g>
+</g>
+</svg>

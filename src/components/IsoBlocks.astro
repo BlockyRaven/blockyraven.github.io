@@ -1,0 +1,37 @@
+---
+// Isometric block pile drawn with the logo's cube colours.
+interface Props { class?: string; cubes: [number, number, number][] }
+const { class: cls, cubes } = Astro.props;
+
+const W = 40; // half width of a cube's top face
+const H = 23; // half height of a cube's top face (≈ 30° iso)
+const Z = 46; // cube side height
+
+const sorted = [...cubes].sort((a, b) => a[0] + a[1] - (b[0] + b[1]) || a[2] - b[2]);
+const faces = sorted.map(([x, y, z]) => {
+  const cx = (x - y) * W;
+  const cy = (x + y) * H - z * Z;
+  const top = `${cx},${cy - H} ${cx + W},${cy} ${cx},${cy + H} ${cx - W},${cy}`;
+  const left = `${cx - W},${cy} ${cx},${cy + H} ${cx},${cy + H + Z} ${cx - W},${cy + Z}`;
+  const right = `${cx + W},${cy} ${cx},${cy + H} ${cx},${cy + H + Z} ${cx + W},${cy + Z}`;
+  return { top, left, right };
+});
+const xs = sorted.flatMap(([x, y]) => [(x - y) * W - W, (x - y) * W + W]);
+const ys = sorted.flatMap(([x, y, z]) => [(x + y) * H - z * Z - H, (x + y) * H - z * Z + H + Z]);
+const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
+---
+
+<svg
+  class={cls}
+  viewBox={`${minX - 1} ${minY - 1} ${maxX - minX + 2} ${maxY - minY + 2}`}
+  aria-hidden="true"
+  focusable="false"
+>
+  {faces.map((f) => (
+    <g stroke="#1e1e1e" stroke-opacity="0.18" stroke-width="0.8" stroke-linejoin="round">
+      <polygon points={f.left} fill="#b17520" />
+      <polygon points={f.right} fill="#c88826" />
+      <polygon points={f.top} fill="#edaf4b" />
+    </g>
+  ))}
+</svg>

@@ -1,0 +1,25 @@
+---
+import Legal from '../layouts/Legal.astro';
+import { site } from '../site.config';
+const mail = `mailto:${site.contactEmail}?subject=Clawpon%20data%20deletion`;
+---
+
+<Legal lang="en" path="delete-data" title="Delete my data" description="How to delete your Clawpon progress and any data BlockyRaven holds about you.">
+  <p>Clawpon has no accounts and keeps your progress only on your device, so you are in control of it. Here is how to remove everything.</p>
+
+  <h2>Delete your progress inside the game</h2>
+  <ol>
+    <li>Open Clawpon and tap <strong>Options</strong>.</li>
+    <li>Tap <strong>Delete progress</strong>, then confirm twice.</li>
+  </ol>
+  <p>Your prizes, coins, tickets, stars and cosmetics are erased and the game starts over. This can’t be undone.</p>
+
+  <h2>Delete everything from your phone</h2>
+  <p>Uninstalling Clawpon deletes all of its data. To keep the game but clear its data, go to <strong>Settings → Apps → Clawpon → Storage → Clear storage</strong> (the names vary a little between phones).</p>
+
+  <h2>Delete data we hold</h2>
+  <p>The only personal data we may have are emails you sent us. To have them deleted, write to <a href={mail}>{site.contactEmail}</a> from the same address with the subject “Clawpon data deletion”. We delete them within 30 days and confirm by email.</p>
+
+  <h2>Data held by Google</h2>
+  <p>Your Google Play installs and reviews are managed by Google. You can review or delete them from your <a href="https://myaccount.google.com/data-and-privacy">Google Account</a>.</p>
+</Legal>

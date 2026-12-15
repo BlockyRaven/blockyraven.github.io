@@ -1,0 +1,37 @@
+---
+import Legal from '../../layouts/Legal.astro';
+import { site } from '../../site.config';
+const mail = `mailto:${site.contactEmail}`;
+---
+
+<Legal lang="es" path="terms" title="Términos del servicio" description="Las reglas para jugar Clawpon y usar el sitio de BlockyRaven.">
+  <p>Estos términos se aplican al juego <strong>Clawpon</strong> y a este sitio web, ambos de BlockyRaven. Al instalar o jugar Clawpon los aceptas. Si no estás de acuerdo, desinstala el juego.</p>
+
+  <h2>Jugar Clawpon</h2>
+  <p>Te damos una licencia personal, no exclusiva e intransferible para instalar Clawpon desde Google Play y jugarlo en tus propios dispositivos sin fines comerciales.</p>
+  <p>Por favor, no copies, revendas, descompiles ni modifiques el juego; no extraigas su arte, modelos, música o sonidos, ni uses trampas o herramientas que cambien su funcionamiento.</p>
+
+  <h2>Monedas, fichas y premios</h2>
+  <p>Las monedas, fichas, premios y demás objetos de Clawpon son parte del juego. No tienen valor real, no se pueden cambiar por dinero y no se pueden pasar a otro jugador o dispositivo. Como tu progreso se guarda solo en tu teléfono, si desinstalas el juego o borras sus datos se pierde y no podemos recuperarlo.</p>
+
+  <h2>Cambios en el juego</h2>
+  <p>Podemos actualizar Clawpon para corregir errores, equilibrar el juego o agregar contenido, y por eso algunos objetos o funciones pueden cambiar. Intentaremos que tu progreso guardado siga funcionando con cada actualización.</p>
+
+  <h2>Nuestro trabajo</h2>
+  <p>Clawpon, el nombre BlockyRaven y su logo del cuervo, y el arte, los modelos, la música y los textos de este sitio son de BlockyRaven o se usan con licencia. Los recursos de terceros tienen sus créditos dentro del juego.</p>
+
+  <h2>Assets que vendemos en itch.io</h2>
+  <p>Los modelos y packs que vendemos en <a href={site.itchProfile}>itch.io</a> traen su propia licencia dentro de cada descarga. Esa licencia y los términos de itch.io definen cómo puedes usarlos.</p>
+
+  <h2>Sin garantía</h2>
+  <p>Clawpon se ofrece gratis y “tal cual”. Trabajamos para que sea entretenido y estable, pero no podemos prometer que funcione siempre sin errores o en todos los dispositivos.</p>
+
+  <h2>Límite de responsabilidad</h2>
+  <p>En la medida en que la ley lo permita, BlockyRaven no responde por daños indirectos o incidentales, ni por la pérdida del progreso del juego, derivados de su uso. Nada en estos términos limita los derechos que tengas como consumidor según la ley de tu país.</p>
+
+  <h2>Cambios en estos términos</h2>
+  <p>Podemos actualizar estos términos cuando el juego cambie. La fecha de arriba indica la versión más reciente; si sigues jugando después de un cambio, lo aceptas.</p>
+
+  <h2>Contacto</h2>
+  <p>Preguntas sobre estos términos: <a href={mail}>{site.contactEmail}</a></p>
+</Legal>

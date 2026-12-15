@@ -1,0 +1,27 @@
+---
+import Legal from '../../layouts/Legal.astro';
+import { href } from '../../i18n';
+import { site } from '../../site.config';
+const mail = `mailto:${site.contactEmail}?subject=Soporte%20Clawpon`;
+---
+
+<Legal lang="es" path="support" title="Contacto y soporte" description="Pide ayuda con Clawpon o con los assets voxel de BlockyRaven." showUpdated={false}>
+  <p>BlockyRaven es una sola persona, así que cada mensaje me llega directo. Escríbeme a <a href={mail}>{site.contactEmail}</a> y te respondo lo antes posible, normalmente en pocos días.</p>
+
+  <h2>Reportar un problema con Clawpon</h2>
+  <p>Cuéntame qué pasó y qué esperabas que pasara. Estos datos me ayudan a arreglarlo más rápido:</p>
+  <ul>
+    <li>El modelo de tu teléfono y la versión de Android.</li>
+    <li>La versión del juego (aparece al final de Opciones).</li>
+    <li>Una captura o un video corto, si puedes.</li>
+  </ul>
+
+  <h2>Preguntas frecuentes</h2>
+  <p><strong>¿Cómo cambio el idioma?</strong> Abre Opciones → Idioma y elige English o Español.</p>
+  <p><strong>Cambié de teléfono. ¿Puedo pasar mi progreso?</strong> Todavía no. El progreso se guarda solo en el teléfono donde juegas.</p>
+  <p><strong>¿Necesito internet?</strong> No. Clawpon funciona completamente sin conexión.</p>
+  <p><strong>¿Cómo empiezo de cero?</strong> Mira <a href={href('es', 'delete-data')}>Borrar mis datos</a>.</p>
+
+  <h2>Assets voxel</h2>
+  <p>¿Compraste un pack en <a href={site.itchProfile}>itch.io</a> y necesitas ayuda para instalarlo, o quieres un modelo a medida para tu servidor? Escribe a la misma dirección e incluye el nombre del pack y tu plugin (ItemsAdder, Oraxen, ModelEngine o MythicMobs).</p>
+</Legal>

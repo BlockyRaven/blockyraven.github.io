@@ -1,0 +1,27 @@
+---
+import Legal from '../layouts/Legal.astro';
+import { href } from '../i18n';
+import { site } from '../site.config';
+const mail = `mailto:${site.contactEmail}?subject=Clawpon%20support`;
+---
+
+<Legal lang="en" path="support" title="Contact & Support" description="Get help with Clawpon or BlockyRaven's voxel assets." showUpdated={false}>
+  <p>BlockyRaven is one person, so every message reaches me directly. Write to <a href={mail}>{site.contactEmail}</a> and I’ll answer as soon as I can, usually within a few days.</p>
+
+  <h2>Reporting a problem with Clawpon</h2>
+  <p>Tell me what happened and what you expected. These details help me fix it faster:</p>
+  <ul>
+    <li>Your phone model and Android version.</li>
+    <li>The game version (shown at the bottom of Options).</li>
+    <li>A screenshot or short video, if you can.</li>
+  </ul>
+
+  <h2>Common questions</h2>
+  <p><strong>How do I change the language?</strong> Open Options → Language and choose English or Español.</p>
+  <p><strong>I changed phones. Can I move my progress?</strong> Not yet. Progress is saved only on the phone where you play.</p>
+  <p><strong>Do I need an internet connection?</strong> No. Clawpon plays fully offline.</p>
+  <p><strong>How do I start over?</strong> See <a href={href('en', 'delete-data')}>Delete my data</a>.</p>
+
+  <h2>Voxel assets</h2>
+  <p>Bought a pack on <a href={site.itchProfile}>itch.io</a> and need help setting it up, or want a custom model for your server? Write to the same address and include the pack name and your plugin (ItemsAdder, Oraxen, ModelEngine or MythicMobs).</p>
+</Legal>
